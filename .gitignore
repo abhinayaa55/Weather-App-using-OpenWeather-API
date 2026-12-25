@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+outputs/*.csv
+mini_projects/contact_book/contacts.json
+capstone_employee_analysis/outputs/*.csv
